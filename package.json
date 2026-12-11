@@ -1,0 +1,19 @@
+{
+  "name": "nuke-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord nuke bot (discord.js v14) - chay trong VSCode",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "raid": "node src/raider.js",
+    "check": "node --check src/index.js && node --check src/raider.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
